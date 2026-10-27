@@ -9,7 +9,7 @@
 ###
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=nanashi193.nanashi193&left_text=visitors"  />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=nanashi-vie.nanashi-vie&left_text=visitors"  />
   <img src="https://img.shields.io/badge/🎓university-FPT-orange?style=flat" alt="university"/>
   <img src="https://img.shields.io/badge/hobby-japanese%20lifestyle-green?style=flat" alt="hobby"/>
 </div>
@@ -57,10 +57,10 @@
 ###
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=nanashi193&show_icons=true&hide_border=false&border_radius=5&theme=nightowl" height="175" alt="stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=nanashi-vie&show_icons=true&hide_border=false&border_radius=5&theme=nightowl" height="175" alt="stats" />
   <br/>
   
-  [![GitHub Streak](https://nanashi-github-readme-streak-stats.vercel.app?user=nanashi193&theme=nightowl)](https://git.io/streak-stats)
+  [![GitHub Streak](https://nanashi-github-readme-streak-stats.vercel.app?user=nanashi-vie&theme=nightowl)](https://git.io/streak-stats)
 </div>
 
 ###
