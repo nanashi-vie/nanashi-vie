@@ -1,4 +1,4 @@
-<h2 align="center">Nanashi</h2>
+<h2 align="center">nanashi</h2>
 
 ###
 
