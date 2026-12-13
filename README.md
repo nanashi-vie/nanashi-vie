@@ -29,8 +29,6 @@
   <img width="23" />
   <img src="https://skillicons.dev/icons?i=angular" height="43" alt="angularjs logo"  />
   <img width="23" />
-  <img src="https://skillicons.dev/icons?i=react" height="43" alt="react logo"  />
-  <img width="23" />
   <img src="https://skillicons.dev/icons?i=html" height="43" alt="html5 logo"  />
   <img width="23" />
   <img src="https://skillicons.dev/icons?i=css" height="43" alt="css3 logo"  />
